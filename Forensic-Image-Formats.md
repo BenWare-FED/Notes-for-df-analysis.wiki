@@ -12,3 +12,6 @@
 bit-for-bit copy from the evidence source.
 Same size as the source of the evidence.
 No additional metadata about the image file contained within the file.
+
+
+## Extra notes
