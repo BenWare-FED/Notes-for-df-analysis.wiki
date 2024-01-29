@@ -35,6 +35,9 @@ No additional metadata about the image file contained within the file.
 
 -E01 images will never have matching hashes due to metadata such as timestamps
 
+### How to verify if they are the same
+-Check the txt file, the computed hashes will be the same as it is just the evidence.
+
 ## FTK SMART
 Proprietary format from AccessData
 
