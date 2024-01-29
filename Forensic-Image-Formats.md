@@ -33,6 +33,8 @@ No additional metadata about the image file contained within the file.
 
 -DD hash will not match EO1 hash
 
+-E01 images will never have matching hashes due to metadata such as timestamps
+
 ## FTK SMART
 Proprietary format from AccessData
 
