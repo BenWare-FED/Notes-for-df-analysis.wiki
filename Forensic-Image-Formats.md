@@ -1,4 +1,4 @@
-## Most common:
+## Most common
 
 -Raw images(dd)
 
