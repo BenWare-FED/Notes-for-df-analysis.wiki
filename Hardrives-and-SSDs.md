@@ -61,7 +61,7 @@ Platter one is the top most platter. Platters have two sides with the top side o
 
 **Track**: Laser engraved dots on platters. Measured in areal density. Forms multiple concentric circles. All platters have the same number of tracks on a hard drive. Modern hard drive can reach up to 10,000 tracks. Numbering starts at 0 at the outside of the platter.
 
-**Sector**: The space in between the tracks.
+**Sector**: The space in between the tracks. 512
 
 **Cylinder**:  A group of tracks in a hard drive that can be accessed at the same time by the read/write head. Cylinder number is referenced more than the track number. Number of cylinders is equal to the number of tracks on a single platter.
 
