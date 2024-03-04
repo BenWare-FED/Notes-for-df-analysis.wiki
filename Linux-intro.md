@@ -19,7 +19,7 @@ man (any command) gives a manual for the command
 
 ls     list the contents of the current directory
 
-cd     change directory  ex: cd /usr
+cd     change directory  ex: cd /usr     cd -   moves you back a directory
 
 mkdir  makes a new directory
 
