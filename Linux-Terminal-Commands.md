@@ -47,3 +47,4 @@
 **clear:** Clears the terminal of all text.
 
 **date:** Prints the time and date.
+
