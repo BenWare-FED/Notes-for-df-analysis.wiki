@@ -40,3 +40,18 @@ if=diskpath  of=image.dd
 ### Cloning
 Uncompressed replica of a drive
 if=diskpath    of=diskpath
+
+### Other imaging tools
+variants of the dd:  dcfldd and dc3dd
+
+gnu ddrescue  and dd_rescue
+
+### Using the variants
+dcfldd if=/dev/sdb split=2M of=sdb_image.img hash=md5
+
+split: splits the image into files of certain sizes
+
+hash: used to automatically generate the hash
+
+dc3dd if=/dev/sdb of=sdb_image.img bs=4K hash=md5 log=dc3dd
+
