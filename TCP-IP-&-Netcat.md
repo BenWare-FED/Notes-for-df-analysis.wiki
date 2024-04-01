@@ -10,7 +10,7 @@ FTP:21
 
 First 32 bits in a TCP header are the source and destination ports
 
-### Netcat:
+# Netcat:
 Command line tool for interactin with TCP and UDP
 
 send files or data between machines
