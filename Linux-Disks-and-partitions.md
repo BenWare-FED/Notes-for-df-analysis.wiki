@@ -1,7 +1,7 @@
 ### MBR Partition Scheme:
 Master boot record
 
-has a partition limit
+has a partition limit of 4
 
 
 ### GPT Partition Scheme:
