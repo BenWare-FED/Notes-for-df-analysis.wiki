@@ -3,6 +3,8 @@ Master boot record
 
 has a partition limit of 4
 
+2 terabyte disk limit
+
 
 ### GPT Partition Scheme:
 Has a legacy MBR header
